@@ -1,0 +1,14 @@
+export * from "./features/contracts/provider.js";
+export * from "./features/contracts/errors.js";
+export type { AdapterConfig, FetchLike, ProviderAdapter } from "./features/contracts/adapter.js";
+export * from "./features/commands/command-contracts.js";
+export * from "./features/commands/provider-command-service.js";
+export * from "./features/capabilities/capability-classifier.js";
+export * from "./features/discovery/environment-discovery.js";
+export * from "./features/runtime/provider-runtime.js";
+export * from "./features/diagnostics/provider-diagnostics.js";
+export { createAdapter } from "./features/providers/adapter-registry.js";
+export type { AdapterKind, ProviderRegistration } from "./features/providers/adapter-registry.js";
+export { OpenAICompatibleAdapter } from "./features/providers/openai-compatible/adapter.js";
+export { AnthropicAdapter } from "./features/providers/anthropic/adapter.js";
+export { AzureOpenAIAdapter } from "./features/providers/azure-openai/adapter.js";
