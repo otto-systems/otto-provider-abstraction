@@ -1,6 +1,6 @@
 {
   "name": "@otto/provider-abstraction",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "type": "module",
   "main": "./dist/index.js",
@@ -18,13 +18,15 @@
     "build": "tsc -p tsconfig.build.json",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "vitest run",
-    "validate": "npm run typecheck && npm test && npm run build"
+    "lint:docs": "markdownlint-cli2 \"**/*.md\" \"#node_modules\" \"#.git\" \"#dist\"",
+    "validate": "npm run typecheck && npm test && npm run build && npm run lint:docs"
   },
   "engines": {
     "node": ">=20"
   },
   "devDependencies": {
     "@types/node": "^20.19.43",
+    "markdownlint-cli2": "^0.24.2",
     "typescript": "^5.5.4",
     "vite": "^7.3.1",
     "vitest": "^4.1.12"

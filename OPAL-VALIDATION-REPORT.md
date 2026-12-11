@@ -1,7 +1,7 @@
 # OPAL Validation Report
 
 **Date:** 2026-12-10  
-**Version:** 0.1.0
+**Version:** 0.1.1
 
 ## Validation commands
 
@@ -13,7 +13,7 @@ npm audit --audit-level=low
 ## Results
 
 | Check | Result |
-|---|---|
+| --- | --- |
 | Strict TypeScript type check | PASS |
 | OPAL unit/integration tests | PASS, 12 tests across 6 files |
 | Production build | PASS |
@@ -79,4 +79,4 @@ Azure endpoints before live rollout.
 
 ## Recommendation
 
-**READY FOR MAESTRO OPAL INTEGRATION**
+Status: **READY FOR MAESTRO OPAL INTEGRATION**

@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.1 - 2026-12-10
+
+### Fixed
+
+- Removed consecutive blank lines from the Otto source-of-truth instructions.
+- Standardized Markdown line lengths around the OPAL release.
+- Updated validation documentation to record the bugfix release.
+
 ## 0.1.0 - 2026-12-10
 
 ### Added
